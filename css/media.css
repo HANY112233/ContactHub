@@ -1,0 +1,46 @@
+@media (max-width: 575.9px){
+    .nav-icons{
+        display: none !important;
+    }
+
+    .del-span{
+        display: none;
+    }
+
+    .nav-set{
+        gap: 10px;
+    }
+}
+
+
+
+/* Media > lg and < lg*/
+
+@media (min-width: 640px){
+    .form-btns{
+        flex-direction: row;
+    }
+
+    .cancel-btn{
+        width: 100%;
+    }
+
+    .save-btn{
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 639.9px){
+    .form-btns{
+        flex-direction: column;
+    }
+
+     .cancel-btn{
+        order: 2;
+    }
+
+    .save-btn{
+        order: 1;
+    }
+}
